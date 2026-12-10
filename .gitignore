@@ -1,0 +1,16 @@
+# Data: large files stay out of the repository (bathymetry, multibeam, SSH),
+# but keep the metadata links and the small hand-made tables
+data/**
+!data/**/
+!data/**/metadata.txt
+!data/waypoints/*.csv
+!data/cpies/*.csv
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
