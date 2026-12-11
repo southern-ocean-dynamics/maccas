@@ -52,6 +52,9 @@ Data files are in `data/`. Only the `metadata.txt` files and the small CSV table
 ### Multibeam bathymetry (`data/bathymetry/multibeam/`)
 Each survey folder holds a `metadata.txt` with the link to its metadata record.
 
+This is a good resource for visualizing the data in a more interactive way, where you can add different layers of multibeam data from different surveys.\
+[Geoscience Australia Portal](https://portal.ga.gov.au/)
+
 | Survey | Grid | Area | Metadata |
 |---|---|---|---|
 | AUSTREA2 (NO L'Atalante, 2000, Simrad EM120) | GeoTIFFs at 280, 360 and 440 m, lon-lat (the tiles off Tasmania and New Zealand removed) | Macquarie Ridge, Research Areas 1-3; north of Research Area 4 | [GA 147364](http://pid.geoscience.gov.au/dataset/ga/147364) ([metadata.txt](data/bathymetry/multibeam/austrea2/metadata.txt)) |
