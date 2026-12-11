@@ -5,12 +5,12 @@ Planning maps for the four research areas of IN2027v02, with bathymetry, the Sub
 ## Figures
 
 ### Overview
-AusBathyTopo 250 m bathymetry over the regional domain (137-163°E, 60-48°S), with the SAF (ADT 0.2 m, gold) and PF (ADT -0.62 m, light blue) as the 1993-2024 mean (solid) and mean ± 1 standard deviation (dashed), and the four research areas (red).
+AusBathyTopo 250 m bathymetry over the regional domain (137-163°E, 60-48°S), with the SAF (ADT 0.2 m) and PF (ADT -0.62 m) as the 1993-2024 mean (solid, labelled) and mean ± 1 standard deviation (dashed), in dark grey, and the four research areas (orange-red).
 
 ![Overview map](figs/overview-map.png)
 
 ### Close-ups of the research areas
-Left: AusBathyTopo 250 m with isobaths. Right: all available multibeam grids over faded AusBathyTopo (finest on top). PlateCarree with the aspect ratio corrected for latitude.
+Left: AusBathyTopo 250 m with isobaths. Right: all available multibeam grids over faded AusBathyTopo (finest on top). Fronts and research areas as in the overview. PlateCarree with the aspect ratio corrected for latitude.
 
 **Research Area 1** (SAF; multibeam: AUSTREA2, RS9401)
 
@@ -24,7 +24,7 @@ Left: AusBathyTopo 250 m with isobaths. Right: all available multibeam grids ove
 
 ![Research Area 3](figs/research-area-3.png)
 
-**Research Area 4 and the SOFE CPIES array** (PF; multibeam: AUSTREA2, IN2023_V07)
+**Research Area 4 and the SOFE CPIES array** (PF, with thin black mean ADT contours every 0.1 m; multibeam: AUSTREA2, IN2023_V07)
 
 ![Research Area 4](figs/research-area-4.png)
 
@@ -32,6 +32,18 @@ Note: IN2023_V07 is not in AusBathyTopo 2026. Around Research Area 4, where AusB
 
 ### SWOT passes during the voyage
 [notebooks/02_swot-passes.ipynb](notebooks/02_swot-passes.ipynb) predicts the SWOT passes over the four research areas and the Polar Front transit (RA3 to RA4) for the voyage schedule, set as arrival and departure times (UTC) at each research area so it can be updated during the voyage: which passes fall while we are at each area, near misses within 3 days, coverage of each area by the KaRIn swaths (10-60 km from nadir), a timeline, and maps of the swaths and nadir tracks. Passes and times from CNES [altimetry-search](https://github.com/CNES/search_swot); checked against real SWOT L2 granule start times (2023-2026), its times are good to a few seconds.
+
+Timeline of the passes over each target (filled: ascending, open: descending; size: coverage of the target), with the time on site shaded:
+
+![SWOT passes timeline](figs/swot-passes-timeline.png)
+
+Swaths (10-60 km from nadir) and nadir tracks of the passes while we are at each target:
+
+![SWOT passes on site](figs/swot-passes-on-site.png)
+
+## TODO
+- [ ] Add the multibeam data of the IN2018 voyage (waiting to hear from MNF to obtain the data).
+- [ ] Add the new multibeam track over the SEIR ridge that fills in the data gaps (waiting to hear from MNF).
 
 ## Data
 
